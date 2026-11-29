@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BeatFlow | Modern Music Player</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Main Music Player -->
+    <main class="music-player">
+
+        <!-- Header -->
+        <header class="player-header">
+
+            <div class="logo">
+                <span class="logo-icon">♫</span>
+                <h1>Beat<span>Flow</span></h1>
+            </div>
+
+            <div class="playing-status">
+                <span class="status-dot"></span>
+                NOW PLAYING
+            </div>
+
+        </header>
+
+
+        <!-- Album Artwork -->
+        <section class="album-section">
+
+            <div class="album-artwork">
+                <img
+                    id="cover"
+                    src="assets/images/cover1.jpg"
+                    alt="Album Artwork"
+                >
+            </div>
+
+            <div class="song-info">
+
+                <h2 id="song-title">Dreamscape</h2>
+
+                <p id="artist-name">Unknown Artist</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Audio Element -->
+        <audio id="audio"></audio>
+
+
+        <!-- Progress Bar -->
+        <section class="progress-section">
+
+            <input
+                type="range"
+                id="progress"
+                min="0"
+                max="100"
+                value="0"
+                aria-label="Song progress"
+            >
+
+            <div class="time-info">
+
+                <span id="current-time">0:00</span>
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Playback Controls -->
+        <section class="playback-controls">
+
+            <button
+                id="prev-btn"
+                class="control-btn"
+                aria-label="Previous song"
+                title="Previous"
+            >
+                ⏮
+            </button>
+
+            <button
+                id="play-btn"
+                class="play-btn"
+                aria-label="Play music"
+                title="Play/Pause"
+            >
+                ▶
+            </button>
+
+            <button
+                id="next-btn"
+                class="control-btn"
+                aria-label="Next song"
+                title="Next"
+            >
+                ⏭
+            </button>
+
+        </section>
+
+
+        <!-- Volume Control -->
+        <section class="volume-section">
+
+            <button
+                id="mute-btn"
+                class="volume-icon"
+                aria-label="Mute volume"
+            >
+                🔊
+            </button>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.7"
+                aria-label="Volume"
+            >
+
+            <span id="volume-value">70%</span>
+
+        </section>
+
+
+        <!-- Autoplay -->
+        <section class="autoplay-section">
+
+            <label for="autoplay">
+                <input type="checkbox" id="autoplay" checked>
+                <span>Autoplay next song</span>
+            </label>
+
+        </section>
+
+
+        <!-- Playlist -->
+        <section class="playlist-section">
+
+            <div class="playlist-heading">
+
+                <h3>My Playlist</h3>
+
+                <span id="track-count">3 Songs</span>
+
+            </div>
+
+            <div id="playlist" class="playlist">
+
+                <!-- Playlist items generated using JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="player-footer">
+
+            <p>Made with ❤️ by Kartik</p>
+
+            <p>CodeAlpha Internship - Task 4</p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
