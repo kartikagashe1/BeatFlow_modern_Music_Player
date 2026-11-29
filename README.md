@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎵 BeatFlow – Modern Music Player
 
 A modern, responsive, and interactive music player built using **HTML5, CSS3, and JavaScript** as part of the **CodeAlpha Frontend Development Internship – Task 4**.
@@ -121,3 +122,6 @@ The following functionalities can be tested:
 ⭐ If you like this project, consider giving it a star on GitHub.
 
 **Designed and Developed with ❤️ by Kartik.**
+=======
+# CodeAlpha_Music_Player
+>>>>>>> a7c905dc16c24b82870e92ee2a04baadeaca3b6c
